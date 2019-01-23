@@ -5,7 +5,7 @@
 
 [zip with frameworks](https://github.com/Okaythis/okay_sdk/blob/master/ios.zip)
 
-##CocoaPods
+## CocoaPods
 
 For PSA, use the following entry in your Podfile:
 
