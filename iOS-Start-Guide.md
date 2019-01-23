@@ -5,6 +5,18 @@
 
 [zip with frameworks](https://github.com/Okaythis/okay_sdk/blob/master/ios.zip)
 
+##CocoaPods
+
+For PSA, use the following entry in your Podfile:
+
+```
+pod 'PSA', '~> 1.0.1'
+```
+
+Then run pod install.
+
+In any file you'd like to use Moya in, don't forget to import the framework with `import PSA`.
+
 # Usage
 ## Note
 SDK working only on a real device.
