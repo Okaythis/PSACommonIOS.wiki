@@ -5,7 +5,7 @@
 For PSA, use the following entry in your Podfile:
 
 ```
-pod 'PSA', '~> 1.0.1'
+pod 'PSA', '~> 1.0.3'
 ```
 
 Then run `pod install`.
