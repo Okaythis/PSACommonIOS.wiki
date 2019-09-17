@@ -5,7 +5,7 @@
 For PSA, use the following entry in your Podfile:
 
 ```
-pod 'PSA', '~> 1.0.3'
+pod 'PSASDK', '~> 1.0.6'
 ```
 
 Then run `pod install`.
@@ -17,9 +17,9 @@ In any file you'd like to use Moya in, don't forget to import the framework with
 1. Open the project’s General Tab.
 2. Add PSA and PSACommon frameworks to embedded binaries section.
 
-[zip with PSA framework](https://github.com/Okaythis/PSACommonIOS/raw/master/PSA.zip)
+[zip with PSA framework](https://github.com/Okaythis/PSACommonIOS/raw/1.0.6/PSA.zip)
 
-[zip with PSACommon framework](https://github.com/Okaythis/PSACommonIOS/raw/master/PSACommon.zip)
+[zip with PSACommon framework](https://github.com/Okaythis/PSACommonIOS/raw/1.0.6/PSACommon.zip)
 
 
 # Usage
